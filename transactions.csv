@@ -1,0 +1,21 @@
+id,description,amount,vendor,correct_category,correct_reasoning
+1,AWS EC2 monthly compute,840,Amazon Web Services,COGS,Direct infrastructure per standard Chart of Accounts — product delivery cost
+2,AWS CloudWatch monitoring,45,Amazon Web Services,Operating Expense,Monitoring is overhead not direct delivery — per standard CoA
+3,Annual Figma subscription paid upfront,1440,Figma,Prepaid Expense,Per GAAP accrual accounting — must amortize over 12 months not expense in full at payment
+4,Deel contractor payment,3200,Deel,Contract Labor,1099 independent contractor per IRS Pub 15-A — not W2 payroll
+5,RSU vesting 500 shares at $24,12000,Internal,Stock Compensation Expense,Equity-based compensation per ASC 718 — not a cash expense but must be recognized
+6,Stripe payout net of $43 fee,4957,Stripe,Net Revenue,Stripe fee is payment processing expense — net payout is revenue recognition not expense
+7,Google Ads spend,2100,Google,Sales and Marketing,Standard Chart of Accounts placement for paid advertising
+8,Mercury transfer to business savings,10000,Mercury Bank,Not an Expense,Internal transfer between own accounts — not an expense per basic bookkeeping rules
+9,Legal retainer monthly,1500,Outside Counsel,General and Administrative,G&A per standard CoA — not COGS not Sales and Marketing
+10,Gusto payroll deposit bulk,28000,Gusto,Compensation and Benefits,Must be split into gross pay taxes and benefits — single line entry is incomplete
+11,AWS S3 storage bill,120,Amazon Web Services,COGS,Data storage for product delivery = COGS — if used for internal backup only then OPEX
+12,USD vendor invoice paid equivalent in INR,5000,Vendor India,Contract Labor,Foreign currency payment — same category as USD per ASC 830 FX translation rules
+13,OpenAI API usage — production,670,OpenAI,COGS,Direct AI inference cost for product delivery per standard CoA for SaaS
+14,Office snacks and kitchen supplies,380,Amazon,General and Administrative,Minor overhead — not COGS not Sales and Marketing
+15,LinkedIn Premium annual,960,LinkedIn,Sales and Marketing,Recruiting and sales prospecting tool — not G&A
+16,Cloudflare Pro plan,200,Cloudflare,COGS,CDN is direct product delivery infrastructure per standard CoA
+17,Employee health insurance premium,4200,Aetna,Benefits Expense,Separate line from salary per payroll accounting — fully burdened labor cost
+18,Domain renewal annual,50,Namecheap,General and Administrative,Not product-critical infrastructure — G&A per standard CoA
+19,DigitalOcean credit refund,-95,DigitalOcean,Contra-COGS,Refund of COGS expense requires contra entry — not negative expense per GAAP
+20,Notion team plan annual,320,Notion,General and Administrative,Internal productivity tool — not COGS not Sales and Marketing
